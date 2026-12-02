@@ -18,7 +18,7 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 **Built with:** Tableau (relationships, focus color, navigation buttons, information button), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/AdvancinginExcelandTableau-Pt_1_17890238975000/ExplanatoryDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/SouthwestOfficeSolutionsMarginRecoveryAnalysis/ExplanatoryDashboard)
 
 ### Cap discounts at 20%: deeper discounts turned $362,740 of revenue into a $135,111 loss
 
@@ -28,7 +28,7 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 **Built with:** Tableau (relationships, filter actions, shared filters, navigation buttons), Excel (account summary and cost-to-serve model)
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/AdvancinginExcelandTableau-Pt_2_17899844502870/AppliedChartDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/SouthwestOfficeSolutionsDiscountPolicyAnalysis/AppliedChartDashboard)
 
 ### Pilot the Wildcat Rewards Card in five states where 44% of customers qualify
 
@@ -65,13 +65,13 @@ I use AI as a fast second opinion: to critique dashboards against Storytelling w
 **Advancing in Excel & Tableau – Pt. 1**
 
 - Which single product subcategory should receive Southwest Office Solutions' margin recovery funding for the coming fiscal year?
-- [Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/AdvancinginExcelandTableau-Pt_1_17890238975000/ExploratoryDashboard)
+- [Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/SouthwestOfficeSolutionsMarginRecoveryAnalysis/ExploratoryDashboard)
 - If I did it again, I would focus more on choosing a chart type that shows the loss more directly.
 
 **Advancing in Excel & Tableau – Pt. 2**
 
 - Where is Southwest Office Solutions losing the most money on its accounts, once the cost of serving each account is subtracted from the profit it generates?
-- [Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/AdvancinginExcelandTableau-Pt_2_17899844502870/AccountPortfolioDashboard)
+- [Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/SouthwestOfficeSolutionsDiscountPolicyAnalysis/AccountPortfolioDashboard)
 - If I did it again, I would compute average discount as total discount dollars over total list price instead of averaging the line-level percentages, which weights a $12 line the same as a $1,200 one.
 
 **Power BI Business Intelligence Training: Introduction to Power BI** (completed Sep 25, 2026)
