@@ -44,7 +44,6 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 - **[Bear Down Bank: Contactless Readiness](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923121700350/ExploratoryDash):** which non-contactless cards to replace early in one year-end batch, and what it will cost (Tableau)
 - **[Brand Standard Application: IMDb](https://public.tableau.com/app/profile/long.tran5069/viz/DataPlusMovies2000-2023_17954228091890/MoviesExplorer):** rebranded a public IMDb movie dashboard and briefed the VP of Advertising Sales on which genres should lead next year's ad pitch (Tableau)
-- **[Getting Started with Tableau](PASTE-GETTING-STARTED-LINK):** my first published Tableau workbook (Tableau). Add its link, or delete this line if the workbook is hidden.
 - **[Adobe Express Work Sample](adobe/tran-data-storytelling.pdf):** replace 440 non-contactless cards for $3,520 and let 1,253 renew on schedule (Adobe Express)
 - **[Pitch Deck](adobe/tran-product-pitch.pdf):** a six-week first phase for Bear Down Bank's card replacement and contactless readiness tracker (Adobe Express)
 
