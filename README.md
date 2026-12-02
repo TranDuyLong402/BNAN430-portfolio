@@ -2,11 +2,11 @@
 
 ## About Me
 
-**Business Analytics Student, University of Arizona** · Aiming for: [Business / Data Analyst] roles
+**Business Analytics Student, University of Arizona** · Aiming for: Business / Data Analyst roles
 
 I turn messy business data into dashboards that answer one decision for one decision maker. My work spans financial modeling in Excel, SQL and relational database design, and data visualization in Tableau, Power BI and Adobe Express. Every dashboard here starts with a business question and ends with a recommendation backed by a number.
 
-[Tableau Public](https://public.tableau.com/app/profile/long.tran5069) · [LinkedIn]((https://www.linkedin.com/in/tran-duy-long-nmru/))
+[Tableau Public](https://public.tableau.com/app/profile/long.tran5069) · [LinkedIn](https://www.linkedin.com/in/tran-duy-long-nmru/)
 
 ## Featured Work
 
