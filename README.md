@@ -14,7 +14,7 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 **Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which single subcategory receives next year's margin-recovery funding
 
-**Recommendation:** Fund Tables. It brought in $200K in revenue from 2022 to 2025 at a −8.46% margin, losing $16,937. That is nearly three times worse than the next-worst subcategory, Bookcases (−2.93%).
+**Recommendation:** Fund Tables. It brought in $200K in revenue from 2022 to 2025 at a **−8.46% margin, losing $16,937**. That is **nearly three times worse** than the next-worst subcategory, Bookcases (−2.93%).
 
 **Built with:** Tableau (relationships, focus color, navigation buttons, information button), Excel
 
@@ -24,7 +24,7 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 **Client:** Southwest Office Solutions · **For:** VP of Sales · **Decision:** the one account-policy change to fund for FY2026
 
-**Recommendation:** Cap line-level discounts at 20% and require approval above it. The 1,391 order lines discounted above 20% lost $135,111 from 2022 to 2025, while every line at or below 20% earned a 21.7% margin.
+**Recommendation:** Cap line-level discounts at 20% and require approval above it. The 1,391 order lines discounted above 20% **lost $135,111** from 2022 to 2025, while every line at or below 20% **earned a 21.7% margin**.
 
 **Built with:** Tableau (relationships, filter actions, shared filters, navigation buttons), Excel (account summary and cost-to-serve model)
 
@@ -34,7 +34,7 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 **Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** where to send the one pilot mailing of the pre-approved Wildcat Rewards offer
 
-**Recommendation:** Mail the pilot to the five former Sagebrush Pay states (Texas, Colorado, Nevada, Utah and New Mexico). At the 670 FICO cutoff, 97 of their 221 customers qualify, more than double the 17% rate in every other state. Texas alone contributes 68 eligible customers.
+**Recommendation:** Mail the pilot to the five former Sagebrush Pay states (Texas, Colorado, Nevada, Utah and New Mexico). At the 670 FICO cutoff, **97 of their 221 customers (44%) qualify**, more than double the **17% rate** in every other state. Texas alone contributes 68 eligible customers.
 
 **Built with:** Tableau (FIXED LOD calculations, parameters, relationships, navigation buttons), Excel (COUNTIFS validation)
 
@@ -44,14 +44,14 @@ I turn messy business data into dashboards that answer one decision for one deci
 
 - **[Bear Down Bank: Contactless Readiness](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923121700350/ExploratoryDash):** which non-contactless cards to replace early in one year-end batch, and what it will cost (Tableau)
 - **[Brand Standard Application: IMDb](https://public.tableau.com/app/profile/long.tran5069/viz/DataPlusMovies2000-2023_17954228091890/MoviesExplorer):** rebranded a public IMDb movie dashboard and briefed the VP of Advertising Sales on which genres should lead next year's ad pitch (Tableau)
-- **[Adobe Express Work Sample](adobe/tran-data-storytelling.pdf):** replace 440 non-contactless cards for $3,520 and let 1,253 renew on schedule (Adobe Express)
-- **[Pitch Deck](adobe/tran-product-pitch.pdf):** a six-week first phase for Bear Down Bank's card replacement and contactless readiness tracker (Adobe Express)
+- **[Adobe Express Work Sample (PDF)](adobe/tran-data-storytelling.pdf):** the Contactless Readiness recommendation retold for an executive: replace 440 non-contactless cards for $3,520 and let 1,253 renew on schedule (Adobe Express)
+- **[Pitch Deck (PDF)](adobe/tran-product-pitch.pdf):** a six-week first phase for Bear Down Bank's card replacement and contactless readiness tracker, built on the same analysis (Adobe Express)
 
 ## Training and Credentials
 
-- **Power BI (DataCamp):** statements of accomplishment in the [power-bi folder](power-bi/), plus my [Power BI story on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/PowerBITrainingCertifications_17911190684970/PowerBI_Story)
-- **Adobe Express:** trainings and badges in the [adobe folder](adobe/)
-- **AI Fluency: Framework & Foundations:** certificate in the [ai folder](ai/)
+- **Power BI (DataCamp):** [Introduction to Power BI](power-bi/Screenshot%20Intro%20PowerBI.png), [Introduction to DAX in Power BI](power-bi/certificate%20PowerBI%20DAX.jpg), [Data Visualization in Power BI](power-bi/Data%20Visualization%20in%20Power%20BI%20certificate_page-0001.jpg), plus my [Power BI story on Tableau Public](https://public.tableau.com/app/profile/long.tran5069/viz/PowerBITrainingCertifications_17911190684970/PowerBI_Story)
+- **Adobe Express:** [work sample](adobe/tran-data-storytelling.pdf) and [pitch deck](adobe/tran-product-pitch.pdf), with trainings in the [adobe folder](adobe/)
+- **AI Fluency: Framework & Foundations (Anthropic):** [certificate](ai/certificate-nfhi9wwb64o5-1788407761.jpg)
 
 ## How I Use AI
 
